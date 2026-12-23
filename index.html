@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Twist Town</title>
+<meta name="description" content="Mes vidéos, du PC au téléphone">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#1c2f5c">
+<link rel="manifest" href="app.webmanifest">
+<link rel="icon" href="icone-192.png">
+<link rel="apple-touch-icon" href="icone-192.png">
+<link rel="preload" href="baloo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-prendre" viewBox="0 0 24 24"><path d="M12 3.5v11m0 0 4.6-4.6M12 14.5 7.4 9.9M4.5 16.5v2a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-2"/></symbol>
+  <symbol id="i-ok" viewBox="0 0 24 24"><path d="m5 12.8 4.6 4.6L19.2 7.6"/></symbol>
+  <symbol id="i-lire" viewBox="0 0 24 24"><path d="M8 5.2v13.6L19 12z" fill="currentColor" stroke-linejoin="round"/></symbol>
+  <symbol id="i-fermer" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="i-note" viewBox="0 0 24 24"><path d="M9 17.5V6l10-2v11.5"/><circle cx="6.5" cy="17.5" r="2.5" fill="currentColor"/><circle cx="16.5" cy="15.5" r="2.5" fill="currentColor"/></symbol>
+  <symbol id="i-voix" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3"/></symbol>
+  <symbol id="i-maison" viewBox="0 0 24 24"><rect x="6.5" y="2.8" width="11" height="18.4" rx="2.6"/><path d="M12 8.5v7M8.5 12h7"/></symbol>
+</svg>
+
+<header class="toit">
+  <h1>Twist Town</h1>
+  <p class="etat" id="etat" role="status" data-etat="cherche">
+    <span id="etat-mot">Connexion au PC</span>
+    <svg class="horloge" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17"/><line id="h" x1="20" y1="20" x2="20" y2="11"/><line id="m" x1="20" y1="20" x2="20" y2="7"/></svg>
+  </p>
+</header>
+
+<main id="page"></main>
+
+<dialog id="salle" aria-label="Lecture">
+  <button class="rond fermer" id="fermer" aria-label="Fermer"><svg><use href="#i-fermer"/></svg></button>
+  <video id="ecran" controls playsinline preload="metadata"></video>
+  <div class="pied" id="pied"></div>
+</dialog>
+<p class="mot" id="mot" role="status" hidden></p>
+<div id="coulisses" hidden></div>
+<script src="app.js" type="module"></script>
+</body>
+</html>
